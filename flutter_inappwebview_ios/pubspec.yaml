@@ -47,7 +47,7 @@ flutter:
     implements: flutter_inappwebview
     platforms:
       ios:
-        pluginClass: InAppWebViewFlutterPlugin
+        pluginClass: SwiftFlutterPlugin
         dartPluginClass: IOSInAppWebViewPlatform
 
   # To add assets to your plugin package, add an assets section, like this:
