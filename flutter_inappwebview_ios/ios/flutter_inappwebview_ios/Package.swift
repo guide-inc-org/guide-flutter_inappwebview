@@ -10,7 +10,7 @@ let package = Package(
         .library(name: "flutter-inappwebview-ios", targets: ["flutter_inappwebview_ios"])
     ],
     dependencies: [
-        .package(url: "https://github.com/Weebly/OrderedSet.git", from: "5.0.0")
+        .package(url: "https://github.com/Weebly/OrderedSet.git", exact: "6.0.3")
     ],
     targets: [
         .target(
