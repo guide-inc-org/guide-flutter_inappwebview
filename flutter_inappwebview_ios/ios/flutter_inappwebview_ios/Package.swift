@@ -20,7 +20,7 @@ let package = Package(
             ],
             resources: [
                 .process("Resources/PrivacyInfo.xcprivacy"),
-                .copy("Storyboards")
+                .process("Storyboards")
             ]
         )
     ]

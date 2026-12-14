@@ -13,8 +13,9 @@ A new Flutter plugin.
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Your Company' => 'email@example.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'flutter_inappwebview_ios/Sources/flutter_inappwebview_ios/**/*'
-  s.exclude_files = 'flutter_inappwebview_ios/Sources/flutter_inappwebview_ios/Resources/**/*', 'flutter_inappwebview_ios/Sources/flutter_inappwebview_ios/Storyboards/**/*'
+  # Swift sources only: exclude_files would also drop the storyboard and the privacy manifest
+  # from `resources` and `resource_bundles` below.
+  s.source_files = 'flutter_inappwebview_ios/Sources/flutter_inappwebview_ios/**/*.swift'
   s.resources = 'flutter_inappwebview_ios/Sources/flutter_inappwebview_ios/Storyboards/**/*.storyboard'
   s.dependency 'Flutter'
   s.resource_bundles = {'flutter_inappwebview_ios_privacy' => ['flutter_inappwebview_ios/Sources/flutter_inappwebview_ios/Resources/PrivacyInfo.xcprivacy']}
